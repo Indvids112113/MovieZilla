@@ -248,8 +248,8 @@ void user(int index)
                     char upi[50];
                     printf("UPI ID: "); 
 					gets(upi);
-					sleep(3);
 					printf("Payment is processing pleas wait.......\n");
+					sleep(3);
                     printf("Success!\n");
                 }
                 else if(paymentmethod == 3)
@@ -291,3 +291,4 @@ void user(int index)
 		}
     }
 }
+
